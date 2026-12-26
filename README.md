@@ -9,6 +9,7 @@ A simple Java Spring Boot app is built with Maven, tested and packaged by Jenkin
 - Dockerfile — container recipe
 - Jenkinsfile — pipeline stages
 - k8s/deployment.yaml — Kubernetes deployment + service
+- App.java -Java app, built and Docker image created by GitHub Actions CI pipeline
 
 ## Pipeline stages
 1. Checkout code from Git
